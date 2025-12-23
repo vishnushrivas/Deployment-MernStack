@@ -1,0 +1,132 @@
+/* ---------- GLOBAL ---------- */
+body {
+  background: #f2f4f7;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  padding: 30px;
+}
+
+
+/* ---------- FORM ---------- */
+.form-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd3d8;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.form-input:focus {
+  border-color: #4f7df3;
+  outline: none;
+  box-shadow: 0 0 4px rgba(79, 125, 243, 0.4);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: linear-gradient(120deg, #4f7df3, #6a5af9);
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 125, 243, 0.4);
+}
+
+/* ---------- SUCCESS MESSAGE ---------- */
+.success {
+  background: #c3f7d4;
+  color: #0f7300;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ---------- ITEM CARD ---------- */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: 0.25s ease;
+  border-left: 5px solid #4f7df3;
+}
+
+.card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.card-category {
+  margin: 6px 0;
+  color: #6b6b6b;
+}
+
+.card-extra {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.btn-delete {
+  background: #ff4d4d;
+  padding: 8px 14px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.btn-delete:hover {
+  background: #e60000;
+}
+
+/* ---------- CLEAR ALL ---------- */
+.btn-clear {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  background: #222;
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-clear:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
